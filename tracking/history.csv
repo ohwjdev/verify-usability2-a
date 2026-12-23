@@ -31,3 +31,4 @@ timestamp,task_id,subtask_id,user_id,action,outcome,detail,command,version,input
 2026-12-23T21:12:36.420Z,P0004,,297915765,submit_encoding,accepted,,campaign.submitScoreDefinition,1,"{""task_id"":""P0004"",""movements"":2,""changes"":1}",30
 2026-12-23T21:13:00.589Z,P0004,S0001,297915765,claim_validation,accepted,,campaign.claimValidation,1,"{""task_id"":""P0004"",""subtask_id"":""S0001""}",31
 2026-12-23T21:13:32.013Z,P0004,S0001,297915765,submit_validation,accepted,pass,campaign.submitValidation,2,"{""task_id"":""P0004"",""subtask_id"":""S0001"",""verdict"":""pass""}",32
+2026-12-23T21:14:27.505Z,T0001,,297915765,claim_encoding,accepted,,campaign.openEditor,1,"{""task_id"":""T0001""}",33
