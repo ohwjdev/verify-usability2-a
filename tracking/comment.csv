@@ -1,3 +1,5 @@
 comment_id,task_id,subtask_id,kind,page,measure_start,measure_end,author_id,timestamp,resolved,parent_id,body,fragment
 762035af,P0001,S0001,fail,1,5,5,297915765,2026-12-23T20:55:52.442Z,true,,Test: the box of measure 5 reaches too far to the right.,
 75c32531,P0002,S0001,fail,2,9,9,297915765,2026-12-23T21:00:52.898Z,true,,"Test: the section Nachspiel starts here, please check its name.",
+a718156c,P0003,S0001,fail,1,12,12,297915765,2026-12-23T21:05:29.018Z,,,Test: is the double barline at 12 right?,
+3a3274c7,P0003,S0001,fail,2,14,14,297915765,2026-12-23T21:05:29.018Z,,,"Test: final barline, please set it again.",
