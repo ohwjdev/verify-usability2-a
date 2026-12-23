@@ -75,7 +75,15 @@
                <p xml:id="p-3">Correct measure zones (P0001)</p>
             </changeDesc>
          </change>
-         <change n="4" isodate="2026-12-23">
+         <change xml:id="change-4" n="4" isodate="2026-12-23">
+            <respStmt xml:id="respStmt-6">
+               <persName xml:id="persName-7" auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc xml:id="changeDesc-4">
+               <p xml:id="p-4">Set the segmentation (P0002)</p>
+            </changeDesc>
+         </change>
+         <change n="5" isodate="2026-12-23">
             <respStmt>
                <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
@@ -319,7 +327,7 @@
                      </staff>
                   </measure>
                </section>
-               <section xml:id="section-2-2" n="2" label="Nachspiel">
+               <section xml:id="section-2-2" n="2" label="Nachspiel des Klaviers">
                   <sb xml:id="sb-2-9" n="5"/>
                   <measure xml:id="measure-25" n="9" facs="#zone-2-9">
                      <staff xml:id="measure-25-staff-1" n="1">
