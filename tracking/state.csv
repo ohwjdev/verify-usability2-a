@@ -1,8 +1,8 @@
 task_id,subtask_id,status,encoder,encoded_at,validate_status_1
 P0001,,completed,297915765,2026-12-23T20:56:54.426Z,
 P0001,S0001,completed,,,pass|297915765|2026-12-23T20:57:42.019Z
-P0002,,validation_required,297915765,2026-12-23T21:01:50.166Z,
-P0002,S0001,validation_required,,,
+P0002,,completed,297915765,2026-12-23T21:01:50.166Z,
+P0002,S0001,completed,,,pass|297915765|2026-12-23T21:02:34.268Z
 P0003,,encoding_required,,,
 P0003,S0001,pending,,,
 P0004,,encoding_required,,,
