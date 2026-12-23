@@ -397,7 +397,7 @@
                            <note dur="4" oct="3" pname="c" xml:id="e-measure-15-3-1" /><note dur="8" oct="2" pname="b" xml:id="e-measure-15-3-2" /><note dur="4" oct="2" pname="g" xml:id="e-measure-15-3-3" /><note dur="8" oct="2" pname="b" xml:id="e-measure-15-3-4" /></layer>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-16" n="16" facs="#zone-1-16">
+                  <measure xml:id="measure-16" n="16" facs="#zone-1-16" right="end">
                      <staff xml:id="measure-16-staff-1" n="1">
                         <layer xml:id="measure-16-layer-1" n="1">
                            <note dur="4" dots="1" oct="4" pname="b" xml:id="e-measure-16-1-1" /><note dur="4" dots="1" oct="4" pname="a" xml:id="e-measure-16-1-2" /></layer>
@@ -658,7 +658,7 @@
                         </layer>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-30" n="14" facs="#zone-2-14">
+                  <measure xml:id="measure-30" n="14" facs="#zone-2-14" right="end">
                      <staff xml:id="measure-30-staff-1" n="1">
                         <layer xml:id="measure-30-layer-1" n="1">
                            <mRest xml:id="measure-30-mRest-1" />
