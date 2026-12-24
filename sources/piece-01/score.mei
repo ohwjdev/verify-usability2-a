@@ -787,7 +787,7 @@
                         </layer>
                      </staff>
                   </measure>
-                  <measure xml:id="measure-24" n="8" facs="#zone-2-8" right="dbl">
+                  <measure xml:id="measure-24" n="8" facs="#zone-2-8">
                      <staff xml:id="measure-24-staff-1" n="1">
                         <layer xml:id="measure-24-layer-1" n="1">
                            <note dur="4" oct="4" pname="f" xml:id="e-measure-24-1-1"/>
