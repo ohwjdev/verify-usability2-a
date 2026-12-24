@@ -7,4 +7,4 @@ a718156c,P0003,S0001,fail,1,12,12,297915765,2026-12-23T21:05:29.018Z,true,,Test:
 a41ff9b4,P0004,S0001,fail,2,,,297915765,2026-12-23T21:11:30.763Z,true,,Staff 2 (Klavier): Test: please name the staff Pianoforte.,
 da43e3b1,T0001,S0001,fail,1,11,11,297915765,2026-12-23T21:16:37.136Z,true,,Test: please check the first note of measure 11.,
 8136a72a,T0001,S0001,fail,1,11,11,297915765,2026-12-24T09:04:17.713Z,,,Test 2026-12-24: check the first note of the lower staff.,
-4f54ecc2,T0001,,comment,1,5,5,297915765,2026-12-24T12:35:32Z,,,Clean-up check 2026-12-24: comment from another tab,
+4f54ecc2,T0001,,comment,1,5,5,297915765,2026-12-24T12:35:32Z,true,,Clean-up check 2026-12-24: comment from another tab,
